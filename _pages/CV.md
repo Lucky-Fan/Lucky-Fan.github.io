@@ -23,7 +23,10 @@ permalink: /cv/
   - Thesis: Research on Impacts of Cycle Superhighways on the Public Cycle Rental Points
 
 # Experiences
-- 2019.09-present, University of Alberta
+- 2026.03-present, KAIST
+  - Postdoctoral Research Fellow
+    - Cho Chun Shik Graduate School of Mobility
+- 2024.09-2025.12, University of Alberta
   - Postdoctoral Research Fellow
     - Research Funded by NSERC Industrial Research Chair (IRC) Grant
 - 2019.09-2024.08, University of Alberta

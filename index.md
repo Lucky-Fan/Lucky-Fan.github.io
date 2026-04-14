@@ -10,32 +10,34 @@ title: "Home"
   <figcaption>A photo of me taken in 2024</figcaption>
 </figure>
 
-Hello, I am Fan Wu (吴帆). I am a Postdoctoral Research Fellow in the department of civil and environmental engineering at [University of Alberta](https://www.ualberta.ca/), Edmonton, Canada. I obtained my PhD degree from [University of Alberta](https://www.ualberta.ca/), and I hold a Master's degree from [Harbin Institute of Technology](https://www.hit.edu.cn/) and a Bachelor's degree from [Southeast University](https://www.seu.edu.cn/) in China. 
-
-Currently, I am engaged in research and projects supported by Industrial Research Chair (IRC) Grant from [NSERC](https://www.nserc-crsng.gc.ca/). My work also involves projects collaborating with industry partners such as [TELUS](https://www.telus.com/en), [Stantec](https://www.stantec.com/en), [Acadis IBI Group](https://www.ibigroup.com/), and [ATS Traffic](https://www.atstraffic.ca/). Additionally, I serve as the team leader and coordinator for one of the projects.
+Hello, I am Fan Wu (吴帆). Since March 2026, I am a Postdoctoral Research Fellow at the [Cho Chun Shik Graduate School of Mobility](https://mo.kaist.ac.kr/en/), [KAIST](https://www.kaist.ac.kr/en/), in Daejeon, South Korea. I obtained my PhD degree from [University of Alberta](https://www.ualberta.ca/), and I hold a Master's degree from [Harbin Institute of Technology](https://www.hit.edu.cn/) and a Bachelor's degree from [Southeast University](https://www.seu.edu.cn/) in China.
 
 <!-- The primary objectives include developing and enhancing a broader range of applications for Vehicle-to-Everything (V2X) technology, thereby improving traffic management efficiency, bolstering safety in mobility, and enhancing the overall travel experience for all participants within the transportation system. -->
 
 
 # Research interests
-My research focuses on addressing efficiency and sustainability issues for urban traffic. I am particularly interested in integrating advances in smart city, intelligent transportation systems, and computer science.
-- Smart transportation and urban mobility 
-- Sustainable issues for urban transportation
-- Reinforcement learning based traffic control
-- Traffic automation and electrification
+My research focuses on autonomous driving and intelligent transportation, integrating advances in AI with traffic operation and control.
+- Autonomous Driving
+- AI in Transportation
+- Traffic Operation and Control
+- Intelligent Transportation System
 
 
 # Contact
 Welcome to my homepage! If you want to know more about me, feel free to explore [CV](_pages/CV.md) part! 
-- Email: [fwu3@ualberta.ca](mailto:fwu3@ualberta.ca)
-- [Google Scholar](https://scholar.google.com/citations?user=5Wl7w1YAAAAJ&hl=en)
+- Email: [fanwu@kaist.ac.kr](mailto:fanwu@kaist.ac.kr)
+- [Google Scholar](https://scholar.google.com/citations?user=mFMgvMEAAAAJ&hl=en)
 - [ResearchGate](https://www.researchgate.net/profile/Fan_Wu33)
 - [Linkedin](https://www.linkedin.com/in/fan-wu-lucky/)
 - [Github](https://github.com/Lucky-Fan)
 
 
 # News
+- 2026-03-06. I started as a Postdoctoral Research Fellow at the Cho Chun Shik Graduate School of Mobility, KAIST.
+- 2025-11-01. I had three papers accepted at TRB, one of which was selected for a Lectern Session.
+- 2024-10-01. I started as a Postdoctoral Research Fellow at the University of Alberta.
 - 2024-09-26. I participated in the IEEE ITSC and did two poster presentation and chaired a session.
+- 2024-09-06. I successfully defended my thesis titled “Traffic Management in Mixed Autonomy with CAVs: Sensing, Signal Optimization, and Trajectory Control”
 - 2024-06-20. I participated in the ITS Canada 2024 Annual Conference & Expo and did two poster presentations.
 - 2024-01-10. I participated in the TRB annual conference and did the poster presentation.
 - 2023-04-25. I am excited and proud to announce I am a recipient of the 2023 Graduate Student Teaching Award.
