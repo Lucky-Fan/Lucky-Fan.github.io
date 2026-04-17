@@ -24,13 +24,14 @@ permalink: /cv/
 
 # Experiences
 - 2026.03-present, KAIST
-  - Postdoctoral Research Fellow
-    - Cho Chun Shik Graduate School of Mobility
+  - Postdoctoral Research Fellow, Cho Chun Shik Graduate School of Mobility
+    - Development of a Physical AI and Infrastructure-Centric AV Control Framework for Mixed-Autonomy Traffic Environments
+    - Connected Autonomous Vehicle Operation Strategy Based on Continuous Flow Road Congestion Mechanism
 - 2024.09-2025.12, University of Alberta
-  - Postdoctoral Research Fellow
+  - Postdoctoral Research Fellow, Department of Civil and Environmental Engineering
     - Research Funded by NSERC Industrial Research Chair (IRC) Grant
 - 2019.09-2024.08, University of Alberta
-  - Graduate Research Assistant
+  - Graduate Research Assistant, Department of Civil and Environmental Engineering
     - NSERC Industrial Project with Stantec: Mobility Pilot as Benchmark (leader and coordinator)
     - NSERC Industrial Project with Telus: 5G+MEC for the Next Generation of ITS (participant)
     - NSERC Industrial Project with ATS Traffic: Digitalizing Work Zones (participant)

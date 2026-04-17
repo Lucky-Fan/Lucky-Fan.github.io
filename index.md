@@ -10,16 +10,14 @@ title: "Home"
   <figcaption>A photo of me taken in 2024</figcaption>
 </figure>
 
-Hello, I am Fan Wu (吴帆). Since March 2026, I am a Postdoctoral Research Fellow at the [Cho Chun Shik Graduate School of Mobility](https://mo.kaist.ac.kr/en/), [KAIST](https://www.kaist.ac.kr/en/), in Daejeon, South Korea. I obtained my PhD degree from [University of Alberta](https://www.ualberta.ca/), and I hold a Master's degree from [Harbin Institute of Technology](https://www.hit.edu.cn/) and a Bachelor's degree from [Southeast University](https://www.seu.edu.cn/) in China.
-
-<!-- The primary objectives include developing and enhancing a broader range of applications for Vehicle-to-Everything (V2X) technology, thereby improving traffic management efficiency, bolstering safety in mobility, and enhancing the overall travel experience for all participants within the transportation system. -->
+Hello, I am Fan Wu (吴帆). Since March 2026, I am a Postdoctoral Research Fellow at the [Cho Chun Shik Graduate School of Mobility](https://mo.kaist.ac.kr/en/), [KAIST](https://www.kaist.ac.kr/en/), in Daejeon, South Korea. I obtained my PhD degree from [University of Alberta](https://www.ualberta.ca/), and I hold a Master's degree from [Harbin Institute of Technology](https://www.hit.edu.cn/) and a Bachelor's degree from [Southeast University](https://www.seu.edu.cn/) in China. My research area is developing and enhancing a broader range of applications for Vehicle-to-Everything (V2X) technology, thereby improving traffic management efficiency, bolstering safety in mobility, and enhancing the overall travel experience for all participants within the transportation system.
 
 
 # Research interests
-My research focuses on autonomous driving and intelligent transportation, integrating advances in AI with traffic operation and control.
+Building on my prior work toward intelligent and efficient transportation systems, I now aim to advance safe, robust, and trustworthy AI-driven decision-making for real-world autonomous driving. My research focuses on the following areas:
 - Autonomous Driving
 - AI in Transportation
-- Traffic Operation and Control
+- Multi-Agent Operation and Control
 - Intelligent Transportation System
 
 
