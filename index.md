@@ -3,48 +3,73 @@ layout: initial
 title: "Home"
 ---
 
-# About me
+<section class="profile" id="about">
+  <div class="profile-content">
+    <p class="eyebrow">Postdoctoral Research Fellow · KAIST</p>
+    <h1>Fan Wu <span class="name-chinese">吴帆</span></h1>
+    <p class="profile-intro">I develop intelligent transportation systems that make automated mobility safer, more efficient, and more trustworthy.</p>
 
-<figure class="right">
-  <img src="assets/images/fan4.jpg" width="200" alt="My portrait"/>
-  <figcaption>A photo of me taken in 2024</figcaption>
-</figure>
+    <p>I am a Postdoctoral Research Fellow at the <a href="https://mo.kaist.ac.kr/en/">Cho Chun Shik Graduate School of Mobility</a>, <a href="https://www.kaist.ac.kr/en/">KAIST</a>, in Daejeon, South Korea. I received my Ph.D. from the University of Alberta, my M.S. from Harbin Institute of Technology, and my B.S. from Southeast University.</p>
 
-Hello, I am Fan Wu (吴帆). Since March 2026, I am a Postdoctoral Research Fellow at the [Cho Chun Shik Graduate School of Mobility](https://mo.kaist.ac.kr/en/), [KAIST](https://www.kaist.ac.kr/en/), in Daejeon, South Korea. I obtained my PhD degree from [University of Alberta](https://www.ualberta.ca/), and I hold a Master's degree from [Harbin Institute of Technology](https://www.hit.edu.cn/) and a Bachelor's degree from [Southeast University](https://www.seu.edu.cn/) in China. My research area is developing and enhancing a broader range of applications for Vehicle-to-Everything (V2X) technology, thereby improving traffic management efficiency, bolstering safety in mobility, and enhancing the overall travel experience for all participants within the transportation system.
+    <div class="profile-links" aria-label="Professional links">
+      <a href="mailto:fanwu@kaist.ac.kr">Email</a>
+      <a href="https://scholar.google.com/citations?user=mFMgvMEAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://www.researchgate.net/profile/Fan_Wu33">ResearchGate</a>
+      <a href="https://www.linkedin.com/in/fan-wu-lucky/">LinkedIn</a>
+      <a href="https://github.com/Lucky-Fan">GitHub</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+    </div>
+  </div>
 
+  <figure class="profile-photo">
+    <img src="{{ '/assets/images/fan4.jpg' | relative_url }}" alt="Portrait of Fan Wu" />
+  </figure>
+</section>
 
-# Research interests
-Building on my prior work toward intelligent and efficient transportation systems, I now aim to advance safe, robust, and trustworthy AI-driven decision-making for real-world autonomous driving. My research focuses on the following areas:
-- Autonomous Driving
-- AI in Transportation
-- Multi-Agent Operation and Control
-- Intelligent Transportation System
+<section class="homepage-section" id="research">
+  <div class="section-heading">
+    <p class="section-number">01</p>
+    <h2>Research Interests</h2>
+  </div>
+  <div class="section-body research-copy">
+    <p>My research explores how connected and automated vehicles can improve transportation systems at scale. Building on my work in traffic sensing, signal optimization, and trajectory control, I now focus on safe, robust, and trustworthy AI-driven decision-making for real-world autonomous driving.</p>
 
+    <div class="interest-grid">
+      <div>
+        <h3>Autonomous Driving</h3>
+        <p>Decision-making and control for automated vehicles in complex, mixed-autonomy environments.</p>
+      </div>
+      <div>
+        <h3>AI in Transportation</h3>
+        <p>Learning-enabled methods that improve the efficiency, safety, and reliability of mobility systems.</p>
+      </div>
+      <div>
+        <h3>Multi-Agent Operations</h3>
+        <p>Coordination and control strategies for connected vehicles and interacting road users.</p>
+      </div>
+      <div>
+        <h3>Intelligent Transportation Systems</h3>
+        <p>V2X applications, traffic management, and infrastructure-centric approaches to future mobility.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-# Contact
-Welcome to my homepage! If you want to know more about me, feel free to explore [CV](_pages/CV.md) part! 
-- Email: [fanwu@kaist.ac.kr](mailto:fanwu@kaist.ac.kr)
-- [Google Scholar](https://scholar.google.com/citations?user=mFMgvMEAAAAJ&hl=en)
-- [ResearchGate](https://www.researchgate.net/profile/Fan_Wu33)
-- [Linkedin](https://www.linkedin.com/in/fan-wu-lucky/)
-- [Github](https://github.com/Lucky-Fan)
-
-
-# News
-- 2026-03-06. I started as a Postdoctoral Research Fellow at the Cho Chun Shik Graduate School of Mobility, KAIST.
-- 2025-11-01. I had three papers accepted at TRB, one of which was selected for a Lectern Session.
-- 2024-10-01. I started as a Postdoctoral Research Fellow at the University of Alberta.
-- 2024-09-26. I participated in the IEEE ITSC and did two poster presentation and chaired a session.
-- 2024-09-06. I successfully defended my thesis titled “Traffic Management in Mixed Autonomy with CAVs: Sensing, Signal Optimization, and Trajectory Control”
-- 2024-06-20. I participated in the ITS Canada 2024 Annual Conference & Expo and did two poster presentations.
-- 2024-01-10. I participated in the TRB annual conference and did the poster presentation.
-- 2023-04-25. I am excited and proud to announce I am a recipient of the 2023 Graduate Student Teaching Award.
-- 2023-01-09. I participated in the TRB annual conference and did the poster presentation.
-- 2022-01-10. I participated in the TRB annual conference and did two poster presentations.
-- 2021-02-17. I also win the People's Choice Award for Institute of Transportation Engineers-University of Alberta (ITEUA) Presentation Competition 2021.   
-- 2021-02-17. I win the Northern Alberta Section of Canadian Institute of Transportation Engineers (NACITE) Top Graduate (First Place) for ITEUA Presentation Competition 2021.
-- 2021-01-25. I participated in the TRB annual conference and did the poster presentation.
-- 2020-11-08. Created this website.
-
-Found more in [archived news](_posts/2020-11-08-archived-news.md) 
-
+<section class="homepage-section news-section" id="news">
+  <div class="section-heading">
+    <p class="section-number">02</p>
+    <h2>Recent News</h2>
+  </div>
+  <div class="section-body">
+    <ol class="news-list">
+      <li><time datetime="2026-03-06">Mar 2026</time><span>I joined the Cho Chun Shik Graduate School of Mobility at KAIST as a Postdoctoral Research Fellow.</span></li>
+      <li><time datetime="2025-11-01">Nov 2025</time><span>Three papers were accepted at the Transportation Research Board Annual Meeting, including one selected for a Lectern Session.</span></li>
+      <li><time datetime="2024-10-01">Oct 2024</time><span>I started as a Postdoctoral Research Fellow at the University of Alberta.</span></li>
+      <li><time datetime="2024-09-26">Sep 2024</time><span>I presented two posters and chaired a session at IEEE ITSC.</span></li>
+      <li><time datetime="2024-09-06">Sep 2024</time><span>I successfully defended my Ph.D. thesis, “Traffic Management in Mixed Autonomy with CAVs: Sensing, Signal Optimization, and Trajectory Control.”</span></li>
+      <li><time datetime="2024-06-20">Jun 2024</time><span>I presented two posters at the ITS Canada Annual Conference &amp; Expo.</span></li>
+      <li><time datetime="2023-04-25">Apr 2023</time><span>I received the University of Alberta Graduate Student Teaching Award.</span></li>
+    </ol>
+    <p class="archive-link"><a href="{{ '/2020-11-08/archived-news' | relative_url }}">View archived news →</a></p>
+  </div>
+</section>

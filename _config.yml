@@ -1,6 +1,6 @@
 # Site settings
 title:          Fan Wu
-description:    "Home"
+description:    "Fan Wu — transportation researcher working on autonomous driving, AI in transportation, and intelligent transportation systems."
 # baseurl:        "/tale"
 url:            "https://Lucky-Fan.github.io"
 
@@ -11,7 +11,7 @@ google_analytics: UA—XXXXXXXX-X
 author:
   name:         Fan Wu
   url:          https://Lucky-Fan.github.io
-  email:        fwu3@ualberta.ca
+  email:        fanwu@kaist.ac.kr
 
 # Build settings
 markdown: kramdown
