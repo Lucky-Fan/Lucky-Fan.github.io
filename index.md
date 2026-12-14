@@ -12,6 +12,7 @@ title: "Home"
     <p>Previously, I held postdoctoral positions at the Korea Advanced Institute of Science and Technology and the University of Alberta, where I earned my Ph.D. degree. I hold a master’s from Harbin Institute of Technology and a bachelor’s from Southeast University.</p>
     <div class="profile-links" aria-label="Academic links">
       <a href="https://scholar.google.com/citations?user=mFMgvMEAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/fan-wu-lucky/">LinkedIn</a>
       <a href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>
       <a href="mailto:wufan@cncico.com">Email</a>
     </div>
@@ -82,7 +83,6 @@ title: "Home"
   </div>
   <div class="contact-profiles">
     <p class="small-heading">Elsewhere</p>
-    <a href="https://www.linkedin.com/in/fan-wu-lucky/">LinkedIn</a>
     <a href="https://www.researchgate.net/profile/Fan_Wu33">ResearchGate</a>
     <a href="https://github.com/Lucky-Fan">GitHub</a>
   </div>
