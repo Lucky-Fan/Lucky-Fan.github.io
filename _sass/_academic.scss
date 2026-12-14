@@ -40,10 +40,7 @@ main:focus { outline: none; }
 
 .academic-home { padding-top: 3.6rem; }
 .profile {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 210px;
-  align-items: start;
-  gap: 3.8rem;
+  display: flow-root;
   padding-bottom: 2.8rem;
   h1 { font-size: 2.8rem; font-weight: 650; line-height: 1.15; letter-spacing: -.045em; margin: 0 0 .75rem; }
   h1 span { font-size: 1.55rem; font-weight: 400; color: $muted; margin-left: .55rem; letter-spacing: .02em; }
@@ -54,9 +51,10 @@ main:focus { outline: none; }
 }
 .location { color: $muted; }
 .profile-portrait {
-  margin: .15rem 0 0;
+  float: right;
+  width: clamp(5rem, 16vw, 10rem);
+  margin: .15rem 0 .8rem clamp(.85rem, 3vw, 2rem);
   img { width: 100%; height: auto; border-radius: 3px; margin: 0; }
-  figcaption { font-family: inherit; font-size: .875rem; color: $muted; margin-top: .6rem; }
 }
 .profile-links { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; padding-top: .25rem; font-size: .95rem; font-weight: 600; }
 .home-section { margin: 0 0 2.8rem; }
@@ -160,16 +158,13 @@ footer {
   .nav ul { width: 100%; gap: 0; justify-content: space-between; }
   .nav li a { padding: .5rem 0 .7rem; font-size: .875rem; }
   .academic-home { padding-top: 2.4rem; }
-  .profile { grid-template-columns: minmax(0, 1fr) 150px; gap: 1.8rem; }
   .profile h1 { font-size: 2.35rem; }
   .profile h1 span { display: block; font-size: 1.25rem; margin: .4rem 0 0; }
   .contact-section { grid-template-columns: minmax(0, 1fr) 150px; gap: 1.8rem; }
 }
 @media (max-width: 520px) {
   main, footer, .nav-container { width: calc(100% - 2.5rem); }
-  .profile { display: flex; flex-direction: column; gap: 1.5rem; padding-bottom: 2.2rem; }
-  .profile-portrait { order: -1; width: 125px; }
-  .profile-portrait figcaption { display: none; }
+  .profile { padding-bottom: 2.2rem; }
   .profile h1 span { display: inline; margin-left: .5rem; }
   .profile .profile-intro { font-size: 1.05rem; }
   .home-section { margin-bottom: 2.3rem; }

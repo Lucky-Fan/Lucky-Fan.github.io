@@ -4,6 +4,9 @@ title: "Home"
 ---
 
 <section class="profile" aria-labelledby="profile-name">
+  <figure class="profile-portrait">
+    <img src="{{ '/assets/images/fan4.jpg' | relative_url }}" width="828" height="1026" alt="Fan Wu" fetchpriority="high">
+  </figure>
   <div class="profile-copy">
     <h1 id="profile-name">Fan Wu <span lang="zh">吴帆</span></h1>
     <p class="profile-role">AI Researcher &amp; Project Lead （人工智能研究员）</p>
@@ -17,10 +20,6 @@ title: "Home"
       <a href="mailto:wufan@cncico.com">Email</a>
     </div>
   </div>
-  <figure class="profile-portrait">
-    <img src="{{ '/assets/images/fan4.jpg' | relative_url }}" width="828" height="1026" alt="Fan Wu" fetchpriority="high">
-    <figcaption>Fan Wu · 吴帆</figcaption>
-  </figure>
 </section>
 
 <section id="research" class="home-section" aria-labelledby="research-title">
