@@ -1,0 +1,56 @@
+---
+layout: home
+title: 吴帆
+lang: zh-CN
+permalink: /zh/
+description: 吴帆，浙江省交通集团技术研究总院有限责任公司人工智能研究员，研究方向包括车路协同、交通状态估计与混合交通控制。
+---
+
+<section class="profile" aria-labelledby="profile-name">
+  <div class="profile-copy">
+    <h1 id="profile-name">吴帆 <span lang="en">Fan Wu</span></h1>
+    <p class="profile-role">人工智能研究员 <span lang="en">（AI Researcher &amp; Project Lead）</span></p>
+    <p class="profile-affiliation">人工智能基础技术应用研究中心<br>浙江省交通集团技术研究总院有限责任公司</p>
+    <p>我于 2026 年 12 月加入浙江省交通集团技术研究总院，从事人工智能在交通系统中的应用研究。</p>
+    <p>此前，我先后在加拿大阿尔伯塔大学和韩国科学技术院（KAIST）从事博士后研究。我在阿尔伯塔大学获得交通工程博士学位，硕士毕业于哈尔滨工业大学，本科毕业于东南大学。</p>
+    <div class="profile-links" aria-label="个人资料">
+      <a href="{{ '/cv/' | relative_url }}" hreflang="en">英文简历</a>
+      <a href="https://scholar.google.com/citations?user=mFMgvMEAAAAJ&amp;hl=zh-CN">Google 学术</a>
+      <a href="mailto:{{ site.author.email }}">电子邮箱</a>
+    </div>
+  </div>
+  <figure class="profile-portrait">
+    <img src="{{ '/assets/images/fan4.jpg' | relative_url }}" width="828" height="1026" alt="吴帆" fetchpriority="high">
+  </figure>
+</section>
+
+<section id="research" class="home-section" aria-labelledby="research-title">
+  <div class="section-heading"><h2 id="research-title">研究方向</h2></div>
+  <ul class="research-topics">
+    <li>自动驾驶</li>
+    <li>交通人工智能</li>
+    <li>智能交通系统</li>
+  </ul>
+  <p>我研究面向自动驾驶与交通管理的人工智能方法，重点关注混合交通环境下的车路协同。以路口为例，当只有部分车辆能够共享轨迹数据时，我们如何判断哪里正在排队，为等候过街的行人安排合适的放行时机，并引导自动驾驶车辆安全通过路口？</p>
+  <p>围绕这些问题，我研究如何利用稀疏轨迹估计交通状态、兼顾行人需求优化信号配时，以及用强化学习控制自动驾驶车辆。贯穿这些研究的一个兴趣是，如何将交通流规律与车辆动力学融入 AI 方法，使系统在不熟悉的交通场景中也能做出可靠决策。我目前的目标是让实际交通系统中的 AI 决策更安全、更稳健、更值得信赖。</p>
+</section>
+
+<section id="publications" class="home-section" aria-labelledby="publications-title">
+  <div class="section-heading">
+    <h2 id="publications-title">代表论文</h2>
+    <a href="{{ '/#publications' | relative_url }}" hreflang="en">更多论文（英文）</a>
+  </div>
+  <ol class="publication-list publication-highlights">
+    {% for paper in site.data.publications limit:5 %}
+    {% include publication.html paper=paper %}
+    {% endfor %}
+  </ol>
+</section>
+
+<section id="contact" class="home-section contact-section" aria-labelledby="contact-title">
+  <div>
+    <h2 id="contact-title">联系方式</h2>
+    <p>欢迎通过邮件交流与洽谈合作。</p>
+    <a class="contact-email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  </div>
+</section>

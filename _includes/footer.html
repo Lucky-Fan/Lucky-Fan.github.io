@@ -1,5 +1,10 @@
 <footer>
   <span>
-    &copy; <time datetime="{{ site.time }}">{{ site.time | date: '%Y' }}</time> {{ site.author.name }}. Made with Jekyll using the <a href="https://github.com/chesterhow/tale/">Tale</a> theme.
+    &copy; <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: '%Y' }}</time> {{ site.author.name }}
   </span>
+  <div class="footer-links">
+    <a href="{{ '/posts/' | relative_url }}">{% if page.lang == 'zh-CN' %}英文归档{% else %}Archive{% endif %}</a>
+    <a href="https://github.com/Lucky-Fan">GitHub</a>
+    <a href="#main-content">{% if page.lang == 'zh-CN' %}回到顶部{% else %}Back to top{% endif %}</a>
+  </div>
 </footer>

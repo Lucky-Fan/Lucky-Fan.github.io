@@ -1,6 +1,6 @@
 # Site settings
 title:          Fan Wu
-description:    "Home"
+description:    "Fan Wu is an AI Researcher & Project Lead at the Center for Artificial Intelligence Technology Application, CICO Research Global Co., Ltd., with research interests in autonomous driving, AI in transportation, and connected mobility."
 # baseurl:        "/tale"
 url:            "https://Lucky-Fan.github.io"
 
@@ -11,7 +11,7 @@ google_analytics: UA—XXXXXXXX-X
 author:
   name:         Fan Wu
   url:          https://Lucky-Fan.github.io
-  email:        fwu3@ualberta.ca
+  email:        wufan@cncico.com
 
 # Build settings
 markdown: kramdown
@@ -34,7 +34,7 @@ plugins:
 
 # Permalinks
 paginate:       5
-permalink:      /:year-:month-:day/:title
+permalink:      /:year-:month-:day/:title.html
 paginate_path: "/posts/page:num/"
 
 # Excludes

@@ -1,0 +1,18 @@
+{% assign paper = include.paper %}
+<li>
+  <article class="publication">
+    <a class="publication-figure" href="{{ paper.image | relative_url }}" lang="en" aria-label="View Figure {{ paper.figure }}: {{ paper.image_alt | escape }}">
+      <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" loading="lazy" decoding="async">
+    </a>
+    <div>
+      <h3 lang="en"><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3>
+      {% if page.lang == 'zh-CN' and paper.summary_zh %}<p>{{ paper.summary_zh | escape }}</p>{% endif %}
+      <p class="publication-authors" lang="en">{{ paper.authors | escape | replace: 'Fan Wu', '<strong>Fan Wu</strong>' }}</p>
+      <p class="publication-venue"><cite lang="en">{{ paper.venue | escape }}</cite> · {{ paper.year }}</p>
+      <a class="paper-link" href="https://doi.org/{{ paper.doi }}">{% if page.lang == 'zh-CN' %}论文{% else %}Paper{% endif %}</a>
+      {% if paper.code %}
+      <a class="paper-link" href="{{ paper.code | escape }}" aria-label="{% if page.lang == 'zh-CN' %}{{ paper.title | escape }} 的代码{% else %}Code for {{ paper.title | escape }}{% endif %}">{% if page.lang == 'zh-CN' %}代码{% else %}Code{% endif %}</a>
+      {% endif %}
+    </div>
+  </article>
+</li>

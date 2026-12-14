@@ -1,12 +1,19 @@
-<nav class="nav">
+{% assign home_path = '/' %}
+{% if page.lang == 'zh-CN' %}{% assign home_path = '/zh/' %}{% endif %}
+<nav class="nav" aria-label="{% if page.lang == 'zh-CN' %}主导航{% else %}Main navigation{% endif %}">
   <div class="nav-container">
-    <a href="{{ site.baseurl }}/">
-      <h2 class="nav-title">{{ site.title }}</h2>
+    <a class="nav-title" href="{{ home_path | relative_url }}">
+      {% if page.lang == 'zh-CN' %}吴帆{% else %}{{ site.title }}{% endif %}
     </a>
     <ul>
-      <li><a href="{{ '/posts' | prepend: site.baseurl }}/">Posts</a></li>
-      <li><a href="{{ '/tags' | prepend: site.baseurl }}">Tags</a></li>
-      <li><a href="{{ '/cv' | prepend: site.baseurl }}">CV</a></li>
+      <li><a href="{{ home_path | relative_url }}"{% if page.url == home_path %} aria-current="page"{% endif %}>{% if page.lang == 'zh-CN' %}首页{% else %}Home{% endif %}</a></li>
+      <li><a href="{{ home_path | relative_url }}#research">{% if page.lang == 'zh-CN' %}研究方向{% else %}Research{% endif %}</a></li>
+      <li><a href="{{ home_path | relative_url }}#publications">{% if page.lang == 'zh-CN' %}代表论文{% else %}Publications{% endif %}</a></li>
+      <li><a href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>{% if page.lang == 'zh-CN' %}英文简历{% else %}CV{% endif %}</a></li>
+      <li><a href="{{ home_path | relative_url }}#contact">{% if page.lang == 'zh-CN' %}联系{% else %}Contact{% endif %}</a></li>
+      {% if page.layout == 'home' %}
+      <li>{% if page.lang == 'zh-CN' %}<a href="{{ '/' | relative_url }}" lang="en" hreflang="en">English</a>{% else %}<a href="{{ '/zh/' | relative_url }}" lang="zh-CN" hreflang="zh-CN">中文</a>{% endif %}</li>
+      {% endif %}
     </ul>
   </div>
 </nav>

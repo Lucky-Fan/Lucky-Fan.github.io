@@ -1,0 +1,88 @@
+# Default entries appear first. Each figure is cropped from the cited paper.
+- title: "Deep Reinforcement Learning for Trajectory Control of Connected and Automated Vehicles at a Mixed-Traffic Intersection"
+  summary_zh: "用深度强化学习控制网联自动驾驶车辆在混合交通交叉口的行驶轨迹。"
+  authors: "Fan Wu, Huiyu Chen, Tony Qiu"
+  venue: "Journal of Transportation Engineering, Part A: Systems"
+  year: 2026
+  doi: "10.1061/JTEPBS.TEENG-9335"
+  image: "/assets/images/publications/jte-a-2-fig1.webp"
+  figure: 1
+  image_alt: "State inputs and vehicle control commands at a mixed-traffic intersection"
+- title: "Traffic state estimation from vehicle trajectories with anisotropic Gaussian processes"
+  summary_zh: "利用各向异性高斯过程，从部分车辆的轨迹估计路段整体交通状态。"
+  authors: "Fan Wu, Zhanhong Cheng, Huiyu Chen, Zhijun Qiu, Lijun Sun"
+  venue: "Transportation Research Part C: Emerging Technologies"
+  year: 2024
+  doi: "10.1016/j.trc.2024.104646"
+  code: "https://github.com/Lucky-Fan/GP_TSE"
+  image: "/assets/images/publications/trc-fig2.webp"
+  figure: 2
+  image_alt: "Traffic speed maps comparing observations from 5% of trajectories with four estimates and ground truth"
+- title: "Achieving Energy-Efficient and Travel Time-Optimized Trajectory and Signal Control for CAEVs"
+  summary_zh: "联合优化网联自动驾驶电动汽车的行驶轨迹与信号配时，兼顾能耗和通行时间。"
+  authors: "Huiyu Chen, Fan Wu, Tony Z. Qiu"
+  venue: "IEEE Transactions on Intelligent Transportation Systems"
+  year: 2024
+  doi: "10.1109/TITS.2024.3355040"
+  image: "/assets/images/publications/tits-3-fig3.webp"
+  figure: 3
+  image_alt: "Vehicle trajectories for arrivals during red and green signal phases"
+- title: "Adaptive Pushbutton Control for Signalized Pedestrian Midblock Crossings"
+  summary_zh: "研究行人按下过街按钮后，信号灯如何根据行人等待和车辆通行情况调整放行时机。"
+  authors: "Fan Wu, Huiyu Chen, Kaizhe Hou, Zhanhong Cheng, Tony Z. Qiu"
+  venue: "Journal of Transportation Engineering, Part A: Systems"
+  year: 2022
+  doi: "10.1061/JTEPBS.0000659"
+  code: "https://github.com/Lucky-Fan/AMCCs"
+  image: "/assets/images/publications/jte-a-1-fig2.webp"
+  figure: 2
+  image_alt: "Time–space diagram of pedestrian waiting time and vehicle progression at a midblock crossing"
+- title: "A large-scale empirical study on impacting factors of taxi charging station utilization"
+  summary_zh: "利用大规模运营数据，分析哪些因素影响出租车充电站的使用率。"
+  authors: "Haiming Cai, Fan Wu, Zhanhong Cheng, Binliang Li, Jian Wang"
+  venue: "Transportation Research Part D: Transport and Environment"
+  year: 2023
+  doi: "10.1016/j.trd.2023.103687"
+  image: "/assets/images/publications/trd-fig7.webp"
+  figure: 7
+  image_alt: "SHAP summary plot of factors associated with taxi charging station utilization"
+- title: "Spatiotemporal Decomposition and Analysis of Vehicular Arrival on Green in A Signalized Arterial using Trajectories"
+  authors: "Fan Wu, Huiyu Chen, Tony Z. Qiu"
+  venue: "2024 IEEE 27th International Conference on Intelligent Transportation Systems (ITSC)"
+  year: 2024
+  doi: "10.1109/ITSC58415.2024.10920102"
+  image: "/assets/images/publications/itsc-1-fig4.webp"
+  figure: 4
+  image_alt: "Space and time patterns of arterial progression under two signal control strategies"
+- title: "Leveraging Dynamic Right-of-Way Allocation and Tolling Policy for CAV Dedicated Lane Management to Promote CAV and Improve Mobility"
+  authors: "Huiyu Chen, Fan Wu, Kaizhe Hou, Tony Z. Qiu"
+  venue: "IEEE Transactions on Intelligent Transportation Systems"
+  year: 2024
+  doi: "10.1109/TITS.2023.3347392"
+  image: "/assets/images/publications/tits-2-fig2.webp"
+  figure: 2
+  image_alt: "Road network and intersection layout used to evaluate dedicated lanes"
+- title: "Urban Arterial Route Travel Time Prediction Using Connected Vehicle Trajectories by Integrating Cloud and Edge Resources"
+  authors: "Huiyu Chen, Fan Wu, Tony Z. Qiu"
+  venue: "2024 IEEE 27th International Conference on Intelligent Transportation Systems (ITSC)"
+  year: 2024
+  doi: "10.1109/ITSC58415.2024.10919660"
+  image: "/assets/images/publications/itsc-2-fig1.webp"
+  figure: 1
+  image_alt: "Cloud and edge framework for predicting travel times from connected vehicle trajectories"
+- title: "Backpressure-Based Distributed Dynamic Route Control for Connected and Automated Vehicles"
+  authors: "Huiyu Chen, Fan Wu, Kaizhe Hou, Tony Z. Qiu"
+  venue: "IEEE Transactions on Intelligent Transportation Systems"
+  year: 2022
+  doi: "10.1109/TITS.2022.3170788"
+  image: "/assets/images/publications/tits-1-fig1.webp"
+  figure: 1
+  image_alt: "Centralized and edge-computing architectures for connected vehicle routing"
+- title: "Exploring Passengers’ Travel Behaviors Based on Elaboration Likelihood Model under the Impact of Intelligent Bus Information"
+  authors: "Fan Wu, Xiaowei Hu, Shi An, Duo Zhang"
+  venue: "Journal of Advanced Transportation"
+  year: 2019
+  doi: "10.1155/2019/9095279"
+  image: "/assets/images/publications/jat-fig2.webp"
+  figure: 2
+  image_alt: "Hypothesized links between bus information, travel choices, and peripheral route information"
