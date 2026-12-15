@@ -18,6 +18,9 @@ a:hover { text-decoration: underline; }
 a:focus-visible, summary:focus-visible { outline: 2px solid $accent; outline-offset: 5px; border-radius: 2px; }
 ::selection { background: #dcebf6; }
 main, footer, .nav-container { width: calc(100% - 3rem); max-width: 960px; }
+.home-page {
+  main, footer, .nav-container { max-width: 880px; }
+}
 main:focus { outline: none; }
 .skip-link { position: fixed; left: 1rem; top: -5rem; z-index: 20; background: #fff; padding: .7rem 1rem; border: 1px solid $accent; }
 .skip-link:focus { top: .5rem; }
@@ -38,7 +41,10 @@ main:focus { outline: none; }
   li a:hover, li a[aria-current="page"] { color: $accent; border-bottom-color: $accent; text-decoration: none; }
 }
 
-.academic-home { padding-top: 3.6rem; }
+.academic-home {
+  padding-top: 3.6rem;
+  p, li { line-height: 1.6; }
+}
 .profile {
   display: flow-root;
   padding-bottom: 2.8rem;
@@ -52,7 +58,7 @@ main:focus { outline: none; }
 .location { color: $muted; }
 .profile-portrait {
   float: right;
-  width: clamp(5rem, 16vw, 10rem);
+  width: clamp(4.75rem, 15vw, 9.5rem);
   margin: .15rem 0 .8rem clamp(.85rem, 3vw, 2rem);
   img { width: 100%; height: auto; border-radius: 3px; margin: 0; }
 }

@@ -27,6 +27,15 @@
   image: "/assets/images/publications/tits-3-fig3.webp"
   figure: 3
   image_alt: "Vehicle trajectories for arrivals during red and green signal phases"
+- title: "Leveraging Dynamic Right-of-Way Allocation and Tolling Policy for CAV Dedicated Lane Management to Promote CAV and Improve Mobility"
+  summary_zh: "结合动态路权分配与收费策略，管理网联自动驾驶车辆专用道并改善通行效率。"
+  authors: "Huiyu Chen, Fan Wu, Kaizhe Hou, Tony Z. Qiu"
+  venue: "IEEE Transactions on Intelligent Transportation Systems"
+  year: 2024
+  doi: "10.1109/TITS.2023.3347392"
+  image: "/assets/images/publications/tits-2-fig2.webp"
+  figure: 2
+  image_alt: "Road network and intersection layout used to evaluate dedicated lanes"
 - title: "Adaptive Pushbutton Control for Signalized Pedestrian Midblock Crossings"
   summary_zh: "研究行人按下过街按钮后，信号灯如何根据行人等待和车辆通行情况调整放行时机。"
   authors: "Fan Wu, Huiyu Chen, Kaizhe Hou, Zhanhong Cheng, Tony Z. Qiu"
@@ -37,6 +46,14 @@
   image: "/assets/images/publications/jte-a-1-fig2.webp"
   figure: 2
   image_alt: "Time–space diagram of pedestrian waiting time and vehicle progression at a midblock crossing"
+- title: "Backpressure-Based Distributed Dynamic Route Control for Connected and Automated Vehicles"
+  authors: "Huiyu Chen, Fan Wu, Kaizhe Hou, Tony Z. Qiu"
+  venue: "IEEE Transactions on Intelligent Transportation Systems"
+  year: 2022
+  doi: "10.1109/TITS.2022.3170788"
+  image: "/assets/images/publications/tits-1-fig1.webp"
+  figure: 1
+  image_alt: "Centralized and edge-computing architectures for connected vehicle routing"
 - title: "A large-scale empirical study on impacting factors of taxi charging station utilization"
   summary_zh: "利用大规模运营数据，分析哪些因素影响出租车充电站的使用率。"
   authors: "Haiming Cai, Fan Wu, Zhanhong Cheng, Binliang Li, Jian Wang"
@@ -54,14 +71,6 @@
   image: "/assets/images/publications/itsc-1-fig4.webp"
   figure: 4
   image_alt: "Space and time patterns of arterial progression under two signal control strategies"
-- title: "Leveraging Dynamic Right-of-Way Allocation and Tolling Policy for CAV Dedicated Lane Management to Promote CAV and Improve Mobility"
-  authors: "Huiyu Chen, Fan Wu, Kaizhe Hou, Tony Z. Qiu"
-  venue: "IEEE Transactions on Intelligent Transportation Systems"
-  year: 2024
-  doi: "10.1109/TITS.2023.3347392"
-  image: "/assets/images/publications/tits-2-fig2.webp"
-  figure: 2
-  image_alt: "Road network and intersection layout used to evaluate dedicated lanes"
 - title: "Urban Arterial Route Travel Time Prediction Using Connected Vehicle Trajectories by Integrating Cloud and Edge Resources"
   authors: "Huiyu Chen, Fan Wu, Tony Z. Qiu"
   venue: "2024 IEEE 27th International Conference on Intelligent Transportation Systems (ITSC)"
@@ -70,14 +79,6 @@
   image: "/assets/images/publications/itsc-2-fig1.webp"
   figure: 1
   image_alt: "Cloud and edge framework for predicting travel times from connected vehicle trajectories"
-- title: "Backpressure-Based Distributed Dynamic Route Control for Connected and Automated Vehicles"
-  authors: "Huiyu Chen, Fan Wu, Kaizhe Hou, Tony Z. Qiu"
-  venue: "IEEE Transactions on Intelligent Transportation Systems"
-  year: 2022
-  doi: "10.1109/TITS.2022.3170788"
-  image: "/assets/images/publications/tits-1-fig1.webp"
-  figure: 1
-  image_alt: "Centralized and edge-computing architectures for connected vehicle routing"
 - title: "Exploring Passengers’ Travel Behaviors Based on Elaboration Likelihood Model under the Impact of Intelligent Bus Information"
   authors: "Fan Wu, Xiaowei Hu, Shi An, Duo Zhang"
   venue: "Journal of Advanced Transportation"

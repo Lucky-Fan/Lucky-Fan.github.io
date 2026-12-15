@@ -12,11 +12,12 @@ title: "Home"
     <p class="profile-role">AI Researcher &amp; Project Lead （人工智能研究员）</p>
     <p class="profile-affiliation">Center for Artificial Intelligence Technology Application （人工智能基础技术应用研究中心）<br>CICO Research Global Co., Ltd. （浙江省交通集团技术研究总院有限责任公司）</p>
     <p>I joined CICO Research Global Co., Ltd. on December 9, 2026. It is the central research institute of Zhejiang Communications Investment Group (CICO), a <a href="https://fortune.com/company/zhejiang-communications-investment-group/">Fortune Global 500</a> enterprise.</p>
-    <p>Previously, I held postdoctoral positions at the Korea Advanced Institute of Science and Technology and the University of Alberta, where I earned my Ph.D. degree. I hold a master’s from Harbin Institute of Technology and a bachelor’s from Southeast University.</p>
+    <p>Previously, I held postdoctoral positions at Korea Advanced Institute of Science and Technology and University of Alberta, where I earned my Ph.D. I hold a master’s from Harbin Institute of Technology and a bachelor’s from Southeast University.</p>
     <div class="profile-links" aria-label="Academic links">
       <a href="https://scholar.google.com/citations?user=mFMgvMEAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://orcid.org/0000-0001-6220-8323">ORCID</a>
       <a href="https://www.linkedin.com/in/fan-wu-lucky/">LinkedIn</a>
-      <a href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
       <a href="mailto:wufan@cncico.com">Email</a>
     </div>
   </div>
@@ -82,7 +83,8 @@ title: "Home"
   </div>
   <div class="contact-profiles">
     <p class="small-heading">Elsewhere</p>
-    <a href="https://www.researchgate.net/profile/Fan_Wu33">ResearchGate</a>
     <a href="https://github.com/Lucky-Fan">GitHub</a>
+    <a href="https://openreview.net/profile?id=%7EFan_Wu47">OpenReview</a>
+    <a href="https://www.researchgate.net/profile/Fan_Wu33">ResearchGate</a>
   </div>
 </section>
